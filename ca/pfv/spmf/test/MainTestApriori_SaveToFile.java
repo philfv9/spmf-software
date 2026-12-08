@@ -11,7 +11,7 @@ import ca.pfv.spmf.algorithms.frequentpatterns.apriori_fast.AlgoAprioriFAST;
  * 
  * @author Philippe Fournier-Viger
  */
-public class MainTestApriori_SaveToFile {
+public class MainTestApriori_saveToFile {
 
     public static void main(String[] args) throws IOException {
         
@@ -42,7 +42,7 @@ public class MainTestApriori_SaveToFile {
     }
     
     public static String fileToPath(String filename) throws UnsupportedEncodingException{
-		URL url = MainTestApriori_SaveToFile.class.getResource(filename);
+		URL url = MainTestApriori_saveToFile.class.getResource(filename);
 		 return java.net.URLDecoder.decode(url.getPath(),"UTF-8");
 	}
 }

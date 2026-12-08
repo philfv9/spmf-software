@@ -51,7 +51,7 @@ import ca.pfv.spmf.gui.viewers.arffviewer.ARFFDatabase.ARFFAttribute;
 import ca.pfv.spmf.gui.viewers.arffviewer.ARFFDatabase.AttributeType;
 import ca.pfv.spmf.gui.visuals.histograms.HistogramDistributionPanel.Order;
 import ca.pfv.spmf.gui.visuals.histograms.HistogramDistributionWindow;
-import ca.pfv.spmf.test.MainTestApriori_SaveToFile;
+import ca.pfv.spmf.test.MainTestApriori_saveToFile;
 
 /*
  * Copyright (c) 2024 Philippe Fournier-Viger
@@ -319,7 +319,7 @@ public class ARFFDatabaseViewer {
 			path = new File(previousPath);
 		} else {
 			// First time: show the "examples" folder of the SPMF distribution
-			URL main = MainTestApriori_SaveToFile.class.getResource("MainTestApriori_saveToFile.class");
+			URL main = MainTestApriori_saveToFile.class.getResource("MainTestApriori_saveToFile.class");
 			if (main != null && "file".equalsIgnoreCase(main.getProtocol())) {
 				path = new File(main.getPath());
 			}

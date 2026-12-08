@@ -13,7 +13,7 @@ import ca.pfv.spmf.patterns.itemset_array_integers_with_count.Itemsets;
  * 
  * @author Philippe Fournier-Viger
  */
-public class MainTestApriori_SaveToMemory {
+public class MainTestApriori_saveToMemory {
 
 	public static void main(String[] args) throws IOException {
 
@@ -47,7 +47,7 @@ public class MainTestApriori_SaveToMemory {
 	}
 
 	public static String fileToPath(String filename) throws UnsupportedEncodingException {
-		URL url = MainTestApriori_SaveToMemory.class.getResource(filename);
+		URL url = MainTestApriori_saveToMemory.class.getResource(filename);
 		return java.net.URLDecoder.decode(url.getPath(), "UTF-8");
 	}
 }

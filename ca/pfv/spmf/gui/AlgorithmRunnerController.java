@@ -795,7 +795,7 @@ public class AlgorithmRunnerController implements ThreadCompleteListener, Uncaug
 			File path = null;
 			if (previousPath == null) {
 				URL main = MainTestApriori_simple_saveToFile.class.getResource("MainTestApriori_saveToFile.class");
-				if ("file".equalsIgnoreCase(main.getProtocol())) {
+				if (main != null && "file".equalsIgnoreCase(main.getProtocol())) {
 					path = new File(main.getPath());
 				}
 			} else {

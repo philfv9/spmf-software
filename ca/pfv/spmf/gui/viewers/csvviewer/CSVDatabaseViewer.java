@@ -64,7 +64,7 @@ import ca.pfv.spmf.gui.SortableJTable;
 import ca.pfv.spmf.gui.preferences.PreferencesManager;
 import ca.pfv.spmf.gui.visuals.histograms.HistogramDistributionPanel.Order;
 import ca.pfv.spmf.gui.visuals.histograms.HistogramDistributionWindow;
-import ca.pfv.spmf.test.MainTestApriori_SaveToFile;
+import ca.pfv.spmf.test.MainTestApriori_saveToFile;
 
 /**
  * A viewer for CSV database files with a split-pane layout showing a data
@@ -690,7 +690,7 @@ public class CSVDatabaseViewer {
             // If there is no previous path (first time user),
             // show the files in the "examples" package of
             // the spmf distribution.
-            URL main = MainTestApriori_SaveToFile.class.getResource("MainTestApriori_saveToFile.class");
+            URL main = MainTestApriori_saveToFile.class.getResource("MainTestApriori_saveToFile.class");
             if (!"file".equalsIgnoreCase(main.getProtocol())) {
                 path = null;
             } else {

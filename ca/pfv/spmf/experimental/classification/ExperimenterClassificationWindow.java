@@ -494,7 +494,7 @@ public class ExperimenterClassificationWindow extends JFrame
             if (previousPath == null) {
                 URL main = MainTestApriori_simple_saveToFile.class
                         .getResource("MainTestApriori_saveToFile.class");
-                if (!"file".equalsIgnoreCase(main.getProtocol())) {
+                if (main == null || !"file".equalsIgnoreCase(main.getProtocol())) {
                     path = null;
                 } else {
                     path = new File(main.getPath());
